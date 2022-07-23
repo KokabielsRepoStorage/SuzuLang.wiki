@@ -1,0 +1,2 @@
+# This is the setup page, which isn't too complicated.
+Start off by cloning the repo so you can have it on your computer. After that type in npm run setup or node --no-warnings . --setup (Uses ESM modules) and it will generate all of the neccessary files for you!.
